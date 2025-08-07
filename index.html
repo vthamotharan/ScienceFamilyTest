@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Family Science Adventures</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7fafc;
+        }
+        .text-shadow {
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+        }
+        .container {
+            max-width: 1200px;
+        }
+        .tab-button.active {
+            border-bottom: 3px solid #3b82f6;
+            color: #3b82f6;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body class="antialiased text-gray-800">
+    <header class="bg-blue-600 text-white p-6 rounded-b-3xl shadow-lg">
+        <div class="container mx-auto text-center">
+            <h1 class="text-4xl md:text-5xl font-extrabold text-shadow">🧪 Family Science Adventures 🚀</h1>
+            <p class="mt-2 text-xl md:text-2xl font-semibold">Fun and easy science activities for your home!</p>
+        </div>
+    </header>
+
+    <main class="container mx-auto p-4 md:p-8">
+
+        <!-- Introduction Section -->
+        <section class="my-8 text-center bg-white p-6 rounded-2xl shadow-md">
+            <h2 class="text-3xl font-bold mb-4">Welcome to Our Science Corner!</h2>
+            <p class="text-lg leading-relaxed">
+                Science is all around us, and exploring it together as a family is a fantastic way to learn and grow. This page is filled with fun, hands-on activities that use everyday materials, so you can start experimenting right away. Let's get curious and discover something new!
+            </p>
+        </section>
+
+        <!-- Tabbed Content Section -->
+        <section class="my-12 bg-white p-6 rounded-2xl shadow-md">
+            <!-- Tab Buttons -->
+            <div class="flex border-b border-gray-200">
+                <button id="videos-tab-button" class="tab-button active flex-1 py-4 px-6 text-center text-lg md:text-xl transition-colors duration-200 hover:bg-gray-100">
+                    📹 Videos
+                </button>
+                <button id="experiments-tab-button" class="tab-button flex-1 py-4 px-6 text-center text-lg md:text-xl transition-colors duration-200 hover:bg-gray-100">
+                    ⚗️ Experiments
+                </button>
+            </div>
+
+            <!-- Tab Content -->
+            <div id="videos-content" class="tab-content mt-6">
+                <h2 class="text-3xl font-bold text-center mb-6">Videos to Spark Your Curiosity</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Video 1: States of Matter -->
+                    <div class="bg-white p-4 rounded-xl shadow-md overflow-hidden transform transition duration-300 hover:scale-105">
+                        <h3 class="text-xl font-semibold mb-3">Solids, Liquids, and Gases!</h3>
+                        <div class="aspect-w-16 aspect-h-9">
+                            <iframe class="w-full rounded-lg" src="https://www.youtube.com/embed/w4-F0G2aK6E?si=2z7M_Yd5lP4r4G52" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        </div>
+                        <p class="mt-3 text-sm text-gray-600">
+                            A fun video from SciShow Kids explaining the three states of matter.
+                        </p>
+                    </div>
+                    <!-- Video 2: What is a Plant? -->
+                    <div class="bg-white p-4 rounded-xl shadow-md overflow-hidden transform transition duration-300 hover:scale-105">
+                        <h3 class="text-xl font-semibold mb-3">Parts of a Plant</h3>
+                        <div class="aspect-w-16 aspect-h-9">
+                            <iframe class="w-full rounded-lg" src="https://www.youtube.com/embed/P6yM_Wq4W3g?si=hCq6i3qK8B4j8R0z" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        </div>
+                        <p class="mt-3 text-sm text-gray-600">
+                            Learn all about what makes a plant a plant with this engaging video.
+                        </p>
+                    </div>
+                    <!-- Video 3: How Does Sound Work? -->
+                    <div class="bg-white p-4 rounded-xl shadow-md overflow-hidden transform transition duration-300 hover:scale-105">
+                        <h3 class="text-xl font-semibold mb-3">The Science of Sound</h3>
+                        <div class="aspect-w-16 aspect-h-9">
+                            <iframe class="w-full rounded-lg" src="https://www.youtube.com/embed/hO2_3Y9h8k8?si=qfI5tJ0B-o0t7E5H" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        </div>
+                        <p class="mt-3 text-sm text-gray-600">
+                            Investigate how sound is made and how we hear it.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="experiments-content" class="tab-content mt-6 hidden">
+                <h2 class="text-3xl font-bold text-center mb-6">Simple Experiments with Household Items</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <!-- Experiment 1: Lava Lamp -->
+                    <div class="bg-white p-6 rounded-2xl shadow-md transform transition duration-300 hover:shadow-xl">
+                        <h3 class="text-2xl font-bold mb-4">Homemade Lava Lamp</h3>
+                        <p class="mb-4">Create your very own bubbling "lava lamp" using a few kitchen staples!</p>
+                        <div class="bg-blue-50 p-4 rounded-lg mb-4">
+                            <h4 class="font-semibold text-lg mb-2">Materials:</h4>
+                            <ul class="list-disc list-inside space-y-1">
+                                <li>Clear bottle or jar</li>
+                                <li>Vegetable oil</li>
+                                <li>Water</li>
+                                <li>Food coloring</li>
+                                <li>Alka-Seltzer or other effervescent tablet</li>
+                            </ul>
+                        </div>
+                        <h4 class="font-semibold text-lg mb-2">Instructions:</h4>
+                        <ol class="list-decimal list-inside space-y-2">
+                            <li>Fill the bottle about 3/4 of the way with vegetable oil.</li>
+                            <li>Carefully pour water into the bottle until it's nearly full. Notice how the water sinks to the bottom!</li>
+                            <li>Add a few drops of food coloring. The color will mix with the water at the bottom.</li>
+                            <li>Break an effervescent tablet into a few pieces and drop one into the bottle.</li>
+                            <li>Watch the colored water bubble and rise like a lava lamp! Add more tablet pieces for more action.</li>
+                        </ol>
+                        <p class="mt-4 text-sm text-gray-600">
+                            💡 **The Science:** Oil and water don't mix because their molecules are different. The tablet creates a gas, which rises, carrying the colored water with it. When the gas escapes at the top, the water sinks back down.
+                        </p>
+                    </div>
+
+                    <!-- Experiment 2: Dancing Grapes -->
+                    <div class="bg-white p-6 rounded-2xl shadow-md transform transition duration-300 hover:shadow-xl">
+                        <h3 class="text-2xl font-bold mb-4">Dancing Grapes</h3>
+                        <p class="mb-4">Make grapes float and "dance" in a glass of fizzy water!</p>
+                        <div class="bg-blue-50 p-4 rounded-lg mb-4">
+                            <h4 class="font-semibold text-lg mb-2">Materials:</h4>
+                            <ul class="list-disc list-inside space-y-1">
+                                <li>Clear glass</li>
+                                <li>Club soda or sparkling water</li>
+                                <li>A few grapes (fresh or raisins work too!)</li>
+                            </ul>
+                        </div>
+                        <h4 class="font-semibold text-lg mb-2">Instructions:</h4>
+                        <ol class="list-decimal list-inside space-y-2">
+                            <li>Fill the glass about halfway with club soda or sparkling water.</li>
+                            <li>Gently drop in a few grapes.</li>
+                            <li>Wait and watch as the grapes sink, then rise, then sink again!</li>
+                        </ol>
+                        <p class="mt-4 text-sm text-gray-600">
+                            💡 **The Science:** The grapes are denser than the water, so they sink. Bubbles of carbon dioxide from the sparkling water stick to the grapes, making them more buoyant and causing them to rise. At the top, the bubbles pop, the grapes lose their lift, and they sink again. This cycle repeats, making them "dance!"
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Handouts & Activities Section -->
+        <section class="my-12">
+            <h2 class="text-3xl font-bold text-center mb-6">📝 Printable Handouts & Activities</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Handout 1: Nature Observation -->
+                <div class="bg-white p-6 rounded-2xl shadow-md transform transition duration-300 hover:shadow-xl">
+                    <h3 class="text-2xl font-bold mb-4">Nature Walk Observation Guide</h3>
+                    <p class="mb-4">
+                        Turn your next walk into a scientific expedition! Use this guide to look for living and non-living things in your neighborhood.
+                    </p>
+                    <ul class="list-disc list-inside space-y-2 text-sm">
+                        <li>What different types of leaves do you see?</li>
+                        <li>Find three things that are alive and three things that are not.</li>
+                        <li>Look for animal tracks or signs of animals.</li>
+                        <li>Draw a picture of your favorite plant or tree.</li>
+                    </ul>
+                </div>
+                <!-- Handout 2: Weather Tracker -->
+                <div class="bg-white p-6 rounded-2xl shadow-md transform transition duration-300 hover:shadow-xl">
+                    <h3 class="text-2xl font-bold mb-4">Daily Weather Tracker</h3>
+                    <p class="mb-4">
+                        Become a meteorologist! Keep a record of the weather for one week.
+                    </p>
+                    <ul class="list-disc list-inside space-y-2 text-sm">
+                        <li>Draw a picture of the sky each day.</li>
+                        <li>Describe if it's sunny, cloudy, rainy, or snowy.</li>
+                        <li>Is it windy? How can you tell?</li>
+                        <li>Measure and record the temperature (if you have a thermometer).</li>
+                    </ul>
+                </div>
+                <!-- Handout 3: Kitchen Sink Science -->
+                <div class="bg-white p-6 rounded-2xl shadow-md transform transition duration-300 hover:shadow-xl">
+                    <h3 class="text-2xl font-bold mb-4">Kitchen Sink Science Challenge</h3>
+                    <p class="mb-4">
+                        Find five objects in your kitchen and predict if they will sink or float. Test your hypothesis!
+                    </p>
+                    <ul class="list-disc list-inside space-y-2 text-sm">
+                        <li>What is your prediction for a sponge?</li>
+                        <li>What is your prediction for a spoon?</li>
+                        <li>What about a small apple or potato?</li>
+                        <li>Keep a chart of your predictions and results.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-blue-600 text-white p-6 rounded-t-3xl text-center mt-12 shadow-lg">
+        <p class="text-lg">&copy; 2025 Family Science Adventures. Happy exploring!</p>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const videoTabBtn = document.getElementById('videos-tab-button');
+            const experimentsTabBtn = document.getElementById('experiments-tab-button');
+            const videoContent = document.getElementById('videos-content');
+            const experimentsContent = document.getElementById('experiments-content');
+
+            function showTab(tabToShow) {
+                // Hide all content and remove active class from all buttons
+                videoContent.classList.add('hidden');
+                experimentsContent.classList.add('hidden');
+                videoTabBtn.classList.remove('active');
+                experimentsTabBtn.classList.remove('active');
+
+                // Show the selected content and add active class to the button
+                if (tabToShow === 'videos') {
+                    videoContent.classList.remove('hidden');
+                    videoTabBtn.classList.add('active');
+                } else if (tabToShow === 'experiments') {
+                    experimentsContent.classList.remove('hidden');
+                    experimentsTabBtn.classList.add('active');
+                }
+            }
+
+            // Event listeners for the tab buttons
+            videoTabBtn.addEventListener('click', () => showTab('videos'));
+            experimentsTabBtn.addEventListener('click', () => showTab('experiments'));
+
+            // Show the videos tab by default on page load
+            showTab('videos');
+        });
+    </script>
+</body>
+</html>
